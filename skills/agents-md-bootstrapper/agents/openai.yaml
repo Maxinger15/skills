@@ -1,0 +1,7 @@
+interface:
+  display_name: "Agents.md Bootstrapper"
+  short_description: "Import skills into AGENTS.md"
+  default_prompt: "Use $agents-md-bootstrapper to analyze this repo, suggest relevant skills from skills.sh, and import them into AGENTS.md."
+
+policy:
+  allow_implicit_invocation: true
